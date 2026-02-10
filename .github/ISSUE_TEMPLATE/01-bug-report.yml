@@ -1,7 +1,8 @@
 name: "Bug report"
-description: "Create a report to help us improve"
-title: "[Bug]: "
-labels: ["bug report"]
+description: "Report a problem with the Termux app"
+title: "[Bug] <short summary>"
+labels:
+  - bug
 body:
   - type: markdown
     attributes:
@@ -21,6 +22,11 @@ body:
         A clear and concise description of what the problem is. You may attach the logs, screenshots, screen video recording and whatever else that will help to understand the issue.
 
         Issues without proper description will be closed without solution.
+      placeholder: |
+        Example:
+        - Termux crashes when starting
+        - Error message: ...
+        - This started happening after I updated to version ...
     validations:
       required: true
   - type: textarea
@@ -28,11 +34,17 @@ body:
       label: Steps to reproduce the behavior.
       description: |
         Please post all necessary commands that are needed to reproduce the issue.
+      placeholder: |
+        1. Open Termux
+        2. Run: pkg update
+        3. Run: <command>
+        4. Observe: <what happens>
     validations:
       required: true
   - type: textarea
     attributes:
       label: What is the expected behavior?
+      placeholder: Describe what you expected to happen instead.
   - type: textarea
     attributes:
       label: System information
